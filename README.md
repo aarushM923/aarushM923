@@ -1,6 +1,6 @@
 ### Hi, I'm Aarush
 
-CS student at Columbia (class of 2030). I build AI agents, and I study how to catch them when they cheat.
+CS student at Columbia. I build AI agents, and I study how to catch them when they cheat.
 
 **Working on now**
 - [HackGuard](https://github.com/aarushM923/HackGuard): reads a coding model's internal activations to flag reward hacking before the code gets written
